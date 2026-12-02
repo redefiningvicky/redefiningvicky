@@ -138,51 +138,23 @@
   <tbody>
     <tr>
       <td><strong>Programming</strong></td>
-      <td>Python · R · C++ · SQL · HTML · CSS</td>
+      <td>R · <em>In progress:</em> Python · SQL · C++ · HTML/CSS</td>
     </tr>
     <tr>
-      <td><strong>Generative AI</strong></td>
-      <td>ChatGPT · Claude · Gemini</td>
+      <td><strong>AI &amp; App Building</strong></td>
+      <td>Claude · ChatGPT · Gemini · Gamma · Lovable · Replit · v0 · GitHub · Vercel · Neon · Supabase</td>
     </tr>
     <tr>
-      <td><strong>AI-Assisted App Development</strong></td>
-      <td>Lovable · Replit · v0</td>
+      <td><strong>Automation &amp; CRM</strong></td>
+      <td>Zapier · n8n · HubSpot · Clay</td>
     </tr>
     <tr>
-      <td><strong>Databases &amp; Data Services</strong></td>
-      <td>Microsoft Access · Neon · Supabase · Databricks</td>
+      <td><strong>Project &amp; Collaboration</strong></td>
+      <td>Asana · Monday.com · Jira · Notion · Airtable · Slack · Zoom · Google Workspace · Microsoft 365 · Canva</td>
     </tr>
     <tr>
-      <td><strong>GTM & Data Enrichment</strong></td>
-      <td>Clay</td>
-    </tr>
-    <tr>
-      <td><strong>Hosting &amp; Deployment</strong></td>
-      <td>Blogger · GitHub · Vercel</td>
-    </tr>
-    <tr>
-      <td><strong>Data Analysis &amp; Reporting</strong></td>
-      <td>Microsoft Excel · PSPP</td>
-    </tr>
-    <tr>
-      <td><strong>Dashboards &amp; Data Visualization</strong></td>
-      <td>Tableau</td>
-    </tr>
-    <tr>
-      <td><strong>Bioinformatics &amp; Structural Biology</strong></td>
-      <td>AlphaFold 3 Server · ChimeraX</td>
-    </tr>
-    <tr>
-      <td><strong>GIS &amp; Spatial Storytelling</strong></td>
-      <td>ArcGIS · Google Maps</td>
-    </tr>
-    <tr>
-      <td><strong>Hardware &amp; Engineering</strong></td>
-      <td>Arduino · Tinkercad · Circuit Diagram · AutoCAD · SOLIDWORKS</td>
-    </tr>
-    <tr>
-      <td><strong>Design &amp; Presentations</strong></td>
-      <td>Canva · Gamma · Google Slides</td>
+      <td><strong>Data &amp; Engineering</strong></td>
+      <td>Tableau · Databricks · PSPP · ArcGIS · AlphaFold 3 Server · ChimeraX · SOLIDWORKS · AutoCAD · Tinkercad · Arduino</td>
     </tr>
   </tbody>
 </table>
