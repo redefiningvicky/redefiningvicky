@@ -138,23 +138,42 @@
   <tbody>
     <tr>
       <td><strong>Programming</strong></td>
-      <td>R · <em>In progress:</em> Python · SQL · C++ · HTML/CSS</td>
+      <td>
+        <em>Experienced:</em> R<br>
+        <em>In progress:</em> Python · SQL · C++ · HTML/CSS
+      </td>
     </tr>
     <tr>
       <td><strong>AI &amp; App Building</strong></td>
-      <td>Claude · ChatGPT · Gemini · Gamma · Lovable · Replit · v0 · GitHub · Vercel · Neon · Supabase</td>
+      <td>
+        <em>AI tools:</em> Claude · ChatGPT · Gemini · Gamma<br>
+        <em>App builders:</em> Lovable · Replit · v0<br>
+        <em>Code &amp; hosting:</em> GitHub · Vercel<br>
+        <em>Databases:</em> Neon · Supabase
+      </td>
     </tr>
     <tr>
       <td><strong>Automation &amp; CRM</strong></td>
-      <td>Zapier · n8n · HubSpot · Clay</td>
+      <td>
+        <em>Automation:</em> Zapier · n8n<br>
+        <em>CRM &amp; enrichment:</em> HubSpot · Clay
+      </td>
     </tr>
     <tr>
       <td><strong>Project &amp; Collaboration</strong></td>
-      <td>Asana · Monday.com · Jira · Notion · Airtable · Slack · Zoom · Google Workspace · Microsoft 365 · Canva</td>
+      <td>
+        <em>Project management:</em> Asana · Monday.com · Jira · Notion · Airtable<br>
+        <em>Communication:</em> Slack · Zoom<br>
+        <em>Productivity &amp; design:</em> Google Workspace · Microsoft 365 · Canva
+      </td>
     </tr>
     <tr>
       <td><strong>Data &amp; Engineering</strong></td>
-      <td>Tableau · Databricks · PSPP · ArcGIS · AlphaFold 3 Server · ChimeraX · SOLIDWORKS · AutoCAD · Tinkercad · Arduino</td>
+      <td>
+        <em>Data:</em> Tableau · ArcGIS · Databricks · PSPP<br>
+        <em>Science:</em> AlphaFold 3 Server · ChimeraX<br>
+        <em>Engineering:</em> SOLIDWORKS · AutoCAD · Tinkercad · Arduino
+      </td>
     </tr>
   </tbody>
 </table>
