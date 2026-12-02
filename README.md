@@ -146,8 +146,8 @@
     <tr>
       <td><strong>AI &amp; App Building</strong></td>
       <td>
-        <em>AI tools:</em> Claude · ChatGPT · Gemini · Gamma<br>
-        <em>App builders:</em> Lovable · Replit · v0<br>
+        <em>LLMs:</em> Claude · ChatGPT · Gemini<br>
+        <em>AI builders:</em> Lovable · Replit · v0 · Gamma<br>
         <em>Code &amp; hosting:</em> GitHub · Vercel<br>
         <em>Databases:</em> Neon · Supabase
       </td>
